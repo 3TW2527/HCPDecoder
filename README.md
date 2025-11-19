@@ -29,7 +29,7 @@ To use the decoder, you must provide a SIGN\_CONFIG dictionary. This maps the **
 
 The configuration dictionary would look like this:
 
-```json
+```
 sign_mapping = {  
     0: 32,  
     4: 14  
