@@ -12,7 +12,7 @@ SIGN_CONFIG = {
     1: 24,  # 160x24 Sign
     2: 24,  # 160x24 Sign
     3: 17,  # 36x17 Sign
-    4: 14,  # 28x14 Sign << 16 is needed for 14px signs
+    4: 14,  # 28x14 Sign
     5: 21,  # 42x21 Sign
     6: 24,  # 128x24 Sign
 }
@@ -55,8 +55,8 @@ def main():
                     print(f"  Saved 'output/sign_addr{sign.address}_{sign.dimension[0]}x{sign.dimension[1]}.png'")
 
                     # Access the BMP Byte Array directly
-                    bmp_size = len(sign.bmp_array)
-                    print(f"  BMP Bytes: {bmp_size} bytes generated")
+                    # bmp_size = len(sign.bmp_array)
+                    # print(f"  BMP Bytes: {bmp_size} bytes generated")
 
             except socket.timeout:
                 continue
