@@ -10,4 +10,6 @@ wheels/
 .venv
 
 # Development environment
-org/
+junk/
+output/
+example.py
